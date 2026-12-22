@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+  --color-canvas: #fafaf7;
+  --color-ink: #273035;
+  --color-muted: #66747c;
+  --color-line: #d9e0df;
+  --color-mist: #dce8ef;
+  --color-lilac: #e9e0f2;
+  --color-sage: #dfe9dd;
+  --color-blush: #f3e0df;
+  --color-deep: #496b78;
+}
+
+:root {
+  color-scheme: light;
+  --background: #fafaf7;
+  --foreground: #273035;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+::selection {
+  background: #dce8ef;
+  color: #273035;
+}
+
+:focus-visible {
+  outline: 2px solid #496b78;
+  outline-offset: 3px;
+}
+
+.site-shell {
+  background-image: linear-gradient(90deg, rgba(73, 107, 120, 0.045) 1px, transparent 1px);
+  background-size: 48px 100%;
+}
+
+.thread-panel {
+  background-image:
+    repeating-linear-gradient(90deg, rgba(73, 107, 120, 0.14) 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(0deg, rgba(185, 156, 182, 0.12) 0 1px, transparent 1px 18px);
+}
+
+.editorial-title {
+  text-wrap: balance;
+  letter-spacing: -0.035em;
+}
+
+.prose-limited p {
+  max-width: 68ch;
+}
+
+.admin-link {
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
