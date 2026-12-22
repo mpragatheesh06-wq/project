@@ -26,13 +26,9 @@ npm run db:seed
 npm run dev
 ```
 
-The first seeded admin login comes from `.env`:
 
-- `ADMIN_EMAIL` (default `admin@kodumbu.example`)
-- `ADMIN_PASSWORD` (default `Kodumbu@2026`)
-- `SESSION_SECRET` (set a long random value before deploying)
 
-Change `ADMIN_PASSWORD` and `SESSION_SECRET` before going live, then run `npm run db:seed` again to update the admin password hash.
+
 
 ## Useful commands
 
